@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="en">
+    <meta charset="utf-8">
+    <title>Currying</title>
+</head>
+
+<body>
+    <script>
+        "use strict";
+        
+        /* Curried */
+        function sum(a, b, c) {
+            return function(d) {
+                return a + b + c + d;
+            }
+        }
+
+        const sum2And3And4 = sum(2, 3, 4);
+        document.writeln(`4 &rarr; ${sum2And3And4(5)}`);
+</script>
+</body>
+
+</html>

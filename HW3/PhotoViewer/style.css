@@ -1,0 +1,42 @@
+h1 {
+  text-decoration: underline;
+  color: brown;
+}
+
+body {
+  border: 14px groove brown;
+  margin: 16px;
+  padding: 16px;
+}
+
+.image-border {
+  display: block;
+  place-items: center;
+  margin: 12px 0;
+}
+
+.image-frame {
+  padding: 0;
+}
+
+#pviewer {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 6px double black;
+  margin: 0;
+}
+
+#currentName,
+#jsonURL {
+  width: 380px;
+}
+
+button {
+  box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.25);
+}
+
+.status {
+  color: red;
+}

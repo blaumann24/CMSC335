@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <title>Freezin object</title>
+   </head>
+
+   <body>
+      <script>
+         "use strict";
+
+         const school = new Object();
+
+         school.name = "UMCP";
+         school.city = "College Park";
+         Object.freeze(school);
+
+         // school.name = "UMD";    // modifying NOT Allowed (Generates error)
+         // delete school.city;     // deleting NOT Allowed (Generates error)
+         // school.mascot = "terp"; // adding NOT Allowed (Generates error)
+
+         document.writeln(`${school.name} ${school.city}`);
+      </script>
+   </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="en">
+    <meta charset="utf-8">
+    <title>Currying</title>
+</head>
+
+<body>
+    <script>
+        "use strict";
+
+        /* What will be curried */
+        function multiplication(a, b, c) {
+            return a * b * c;
+        }
+        
+        /* Curried */
+        function mult(a) {
+            return function(b) {
+                return function(c) {
+                    return a * b * c;
+                }
+            }
+        }
+
+        const mult2 = mult(2);
+        const mult2And3 = mult2(3);
+        document.writeln(`4 &rarr; ${mult2And3(4)}<br>`);
+        document.writeln(`5 &rarr; ${mult2And3(5)}`);
+</script>
+</body>
+
+</html>

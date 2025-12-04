@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW1_Part2</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+  </head>
+
+  <body>
+    <h1>Weekly Schedule</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Class</th>
+          <th>Work</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Monday</td>
+          <td>None</td>
+          <td>OFF</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>8am-4:45pm</td>
+          <td>6pm-close</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>None</td>
+          <td>OFF</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>8am-4:45pm</td>
+          <td>6pm-close</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>10am-11am</td>
+          <td>OFF</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>None</td>
+          <td>11am-6pm</td>
+        </tr>
+
+        <tr>
+          <td>Sunday</td>
+          <td>None</td>
+          <td>6pm-close</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p id="p1">
+      Daily Mindfulness Meditation Video:
+      <a href="https://www.youtube.com/watch?v=ZToicYcHIOU"
+        >https://www.youtube.com/watch?v=ZToicYcHIOU</a
+      >
+    </p>
+    
+
+    <footer>
+      <hr/>
+      <strong>Last Modified: </strong><!--#echo var="LAST_MODIFIED" --><br>
+    </footer>
+
+</body>
+
+
+</html>

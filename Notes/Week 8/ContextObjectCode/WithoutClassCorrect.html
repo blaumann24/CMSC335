@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <title>Example</title>
+      <meta charset="utf-8">
+   </head>
+
+   <body>
+      <h2>See Console for Results</h2>
+      <input type="button" id="increaseSalary" value="increaseSalary">
+      <input type="button" id="displaySalary" value="displaySalary">
+
+      <script>
+         "use strict";
+         
+         function Salary() {
+            this.salary = 0;
+
+            this.increaseSalary = () => {  // using function keyword will not work
+               console.log("\n****** increaseSalary function ");
+               console.log(`In increaseSalary(), value of "this" is:`);
+               console.log(this);
+               this.salary += 1000;
+               console.log(`In increaseSalary(), value of salary is: ${this.salary}`);
+            };
+
+            this.displaySalary = () => { // using function keyword will not work
+               console.log("\n****** displaySalary function");
+               console.log(`In displaySalary(), value of "this" is:`);
+               console.log(this);
+               console.log(`In displaySalary(), value of salary is: ${this.salary}`);
+            };
+         }
+
+         /* Testing the Salary(). It seems to work. */
+         console.log("**** Testing Salary ****");
+         const salaryTest = new Salary();
+         salaryTest.increaseSalary();
+         salaryTest.displaySalary();
+
+         /*
+            You will not see the salary increase as "this" is associated with 
+            the button and not the Salary object.
+         */
+         const salary = new Salary();
+         document.getElementById("increaseSalary").addEventListener("click", salary.increaseSalary);
+         document.getElementById("displaySalary").addEventListener("click", salary.displaySalary);
+      </script>
+   </body>
+</html>

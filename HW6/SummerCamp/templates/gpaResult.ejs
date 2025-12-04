@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+</head>
+
+<body>
+    <h1>Display GFAs Greater than or Equal to</h1>
+
+    <% if (applicants.length === 0) { %>
+        <p>No applicants found with GPA >= <%= minGpa %></p>
+      <% } else { %>
+        <table border="1">
+          <tr>
+            <th>Name</th>
+            <th>GPA</th>
+          </tr>
+          <% applicants.forEach(a => { %>
+            <tr>
+              <td><%= a.name %></td>
+              <td><%= a.gpa %></td>
+            </tr>
+          <% }) %>
+        </table>
+      <% } %>
+  
+      <p><a href="/">HOME</a></p>
+
+
+</body>
+</html>

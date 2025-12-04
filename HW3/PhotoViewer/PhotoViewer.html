@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Viewer</title>
+    <link rel = "stylesheet" href = "style.css" >
+</head>
+
+
+
+<body>
+    <h1>Photo Viewer</h1>
+
+
+    <section class="image-border">
+        <div class="image-frame">
+          <img id="pviewer" src="InitialImage.jpg" alt="Photo viewer">
+        </div>
+    </section>
+
+
+    <fieldset>
+        <legend>Status</legend>
+        <div class = "now-showing">
+            <label for="currentName">Photo Being Displayed:</label>
+            <input id="currentName" type="text" disabled>
+        </div>
+        <div id="status" class="status">—</div>
+    </fieldset>
+
+    <form>
+        <fieldset>
+            <legend>Loading Images (Local Folder)</legend>
+                <label for="folder">Photos' Folder:</label>
+                <input id="folder" type="text" value="umcp/">
+    
+                <label for="common">Common Name:</label>
+                <input id="common" type="text" value="college"><br>
+    
+                <label for="startNum">Start Photo Number:</label>
+                <input id="startNum" type="number" min="1" value="1" required>
+    
+                <label for="endNum">End Photo Number:</label>
+                <input id="endNum" type="number" min="1" value="6" required>
+    
+                <button id="btnLoadFolder" type="button">Load Photos</button>
+        </fieldset>
+    
+        <fieldset>
+            <legend>Loading Images (JSON File)</legend>
+                <label for="jsonURL">URL:</label>
+                <input id="jsonURL" type="url" value="http://www.cs.umd.edu/~nelson/classes/resources/cmsc335/images/imagesSet1.json">
+                <button id="btnLoadJson" type="button">Load JSON</button>
+        </fieldset>
+    
+        <fieldset>
+            <legend>Iterating</legend>
+            <button id="btnPrev" type="button">Previous Photo</button>
+            <button id="btnNext" type="button">Next Photo</button>
+            <button id="btnFirst" type="button">First Photo</button>
+            <button id="btnLast" type="button">Last Photo</button>
+        </fieldset>
+    
+        <fieldset>
+            <legend>Slideshows</legend>
+            <button id="btnSlide" type="button">SlideShow</button>
+            <button id="btnRandom" type="button">RandomSlideShow</button>
+            <button id="btnStop" type="button">StopSlideShow</button>
+        </fieldset>
+    
+        <hr>
+    
+        <button id="btnReset" type="reset">Reset Form Values</button>
+    </form>
+
+    <script src="code.js" defer></script>
+</body>
+</html>

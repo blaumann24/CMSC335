@@ -1,0 +1,99 @@
+/* Do not remove this rule */
+
+html {
+  font-size: 14px;
+}
+
+h1 {
+  padding: 1rem;
+  color: white;
+}
+
+body {
+  background-color: antiquewhite;
+  margin: 0;
+  padding: 0;
+  color: black;
+  border: 1.5rem solid antiquewhite;
+}
+
+.outermost-container {
+  border: 0.2rem solid brown;
+  padding: 0.25rem;
+  max-width: 64rem;
+}
+
+.outer-container {
+  border: 0.2rem solid brown;
+  padding: 1rem;
+  max-width: 64rem;
+}
+
+.outermost-container,
+.outer-container {
+  display: flex;
+  justify-content: center;
+}
+
+#container {
+  display: block;
+  border: 0.75rem groove blue;
+  padding: 2rem;
+  background-color: white;
+  width: 90%;
+  max-width: 71rem;
+  margin: auto;
+}
+
+#first-paragraph p::first-letter {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+#first-paragraph p:hover {
+  color: red;
+}
+
+body p {
+  color: brown;
+}
+
+h2 {
+  text-decoration: underline;
+  font-size: 1.70rem;
+}
+
+h3 {
+  text-decoration: underline;
+  font-size: 1.25rem;
+}
+
+caption {
+  text-decoration: underline;
+  font-style: italic;
+  margin: 0;
+  color: blue;
+}
+
+table,
+th,
+td {
+  border: 0.07rem solid gray;
+}
+tr:first-child {
+  background-color: antiquewhite;
+}
+
+table tr:first-child th,
+table tr:first-child td {
+  color: brown;
+}
+
+ul,
+ol {
+  margin: 0;
+}
+
+footer p {
+  color: black;
+}

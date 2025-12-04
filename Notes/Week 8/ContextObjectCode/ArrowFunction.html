@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="en">
+    <meta charset="utf-8">
+    <title>Arrow Functions and "this"</title>
+</head>
+
+<body>
+    <script>
+        "use strict";
+
+        function nonArrow() {
+            document.writeln(`Point #1: non arrow: ${this.mascot}<br>`);
+        }
+        const arrow = () => document.writeln(`Point #2: arrow: ${this.mascot}<br>`);
+        const anonymous = function() {document.writeln(`Point #3: anonymous: ${this.mascot}<br>`); }
+
+        const obj1 = new Object();
+        obj1.mascot = "Testudo";
+
+        nonArrow.call(obj1);
+        arrow.call(obj1);    // Will not associate obj1 with "this"
+        anonymous.call(obj1);
+
+        const umd = {
+            city: "College Park",
+            state: "Maryland",
+            getInfo: () => document.writeln(`Point #4: City: ${this.city}, State: ${this.state}<br>`),
+            getInfoTwo: function() { document.writeln(`Point #5: The City: ${this.city}, The State: ${this.state}<br>`) }
+        }
+
+        umd.getInfo();
+        umd.getInfoTwo();
+    </script>
+</body>
+
+</html>

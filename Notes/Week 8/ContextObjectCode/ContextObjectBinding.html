@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <title>Example</title>
+      <meta charset="utf-8">
+   </head>
+
+   <body>
+      <input type="button" id="increaseSalary" value="increaseSalary">
+      <input type="button" id="displaySalary" value="displaySalary">
+
+      <script>
+         "use strict";
+
+         function Salary() {
+            this.salary = 0;
+
+            this.increaseSalary = function () {
+               this.salary += 1000;
+               alert(`In increaseSalary() method: ${this.salary}`);
+            };
+
+            this.displaySalary = function () {
+               alert(`In displaySalary() method: ${this.salary}`);
+            };
+         }
+
+         /* Testing the Salary(). It seems to work. */
+         alert("Testing Salary()");
+         const salaryTest = new Salary();
+         salaryTest.increaseSalary();
+         salaryTest.displaySalary();
+
+         const salary = new Salary();
+         const increaseSalaryBound = salary.increaseSalary.bind(salary);
+         const displaySalaryBound = salary.displaySalary.bind(salary);
+
+         document.getElementById("increaseSalary").addEventListener("click", increaseSalaryBound);
+         document.getElementById("displaySalary").addEventListener("click", displaySalaryBound);
+      </script>
+   </body>
+</html>

@@ -1,0 +1,58 @@
+
+html {
+    font-size: 16px;
+}
+
+
+table, td, th {
+    border: 0.15rem solid green
+}
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 6rem;
+    width: 60%;
+}
+
+
+tr:nth-child(2n) {background-color: rgb(145, 183, 168)}
+
+
+
+h1 {
+    font-family: 'Raleway', sans-serif;
+    text-align: center;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: silver;
+    background-image: url(officebackground.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+
+:root {
+    --my-size: 1.25rem;
+    --my-fav: rgb(145, 183, 168);
+}
+
+#p1 {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--my-fav);
+    font-size: var(--my-size);
+    padding: 1rem;
+}
+
+footer {
+    margin-top: 7rem; /* Adds space before the "Last Modified" text */
+    text-align: center; /* Optional: Centers the text */
+    font-size: var(--my-size); /* Optional: Adjusts the font size */
+  }

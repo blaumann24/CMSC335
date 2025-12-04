@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>UMD HTML/CSS Summer Camp</title>
+    <link rel="stylesheet" href="Summer.css" >
+  </head>
+
+  <body>
+    <div class="outermost-container">
+      <div class="outer-container">
+        <div id="container">
+          <h1>
+            <a href="http://www.cs.umd.edu"
+              ><img src="UMDGlobe.gif" width="90" height="80" alt="UMGGlobe"
+            ></a>
+            <img
+              src="deptcs.png"
+              width="450"
+              height="60"
+              alt="Department of Computer Science"
+            >
+          </h1>
+
+          <h2>UMD HTML/CSS Summer Camp</h2>
+
+          <div id="first-paragraph">
+            <p>
+              The UMD HTML/CSS Summer camp provides seminars to introduce adults
+              to HTML and CSS. Located in the heart of the
+              <strong>City of College Park</strong>, the camp is a two-week
+              program starting June 1<sup>st</sup>
+              and ending on June 22<sup>nd</sup>.
+            </p>
+          </div>
+
+            <h3>Schedule</h3>
+
+            <table>
+              <caption>
+                Weekly Schedule
+              </caption>
+              <tr>
+                <th>Week</th>
+                <th>Monday</th>
+                <th>Wednesday</th>
+                <th>Friday</th>
+              </tr>
+
+              <tr>
+                <td rowspan="2">#1</td>
+                <td>HTML Intro</td>
+                <td>Images</td>
+                <th>Editors</th>
+              </tr>
+
+              <tr>
+                <td>HTML Tags</td>
+                <td>Tables</td>
+                <td><i>Validators</i></td>
+              </tr>
+
+              <tr>
+                <td rowspan="2">#2</td>
+                <td>CSS Intro</td>
+                <td colspan="2">
+                  <a href="https://umd.edu/visit" title="Virtual Tour"
+                    >Campus Tour</a
+                  >
+                </td>
+              </tr>
+
+              <tr>
+                <td>Layout</td>
+                <td>Menus</td>
+                <td>Other</td>
+              </tr>
+            </table>
+
+          <h3>Resources</h3>
+
+          <ol type="A">
+            <li>Online Learning
+            <ul>
+              <li><a href="http://www.htmldog.com/">http://www.htmldog.com/</a></li>
+              <li><a href="http://www.w3schools.com/">http://www.w3schools.com/</a></li>
+            </ul>
+            </li>
+            <li>Validators
+            <ol>
+              <li><a href="http://validator.w3.org/#validate-by-upload/">http://validator.w3.org/#validate-by-upload/</a></li>
+              <li><a href="http://jigsaw.w3.org/css-validator/">http://jigsaw.w3.org/css-validator/</a></li>
+            </ol>
+            </li>
+          </ol>
+
+          <section id="additional-information">
+            <h3>Additional Information</h3>
+            <p>
+              Information about your class instruction can be found at
+              <a href="https://www.cs.umd.edu/~nelson/"
+                >Intstrucor.html</a
+              >
+            </p>
+          </section>
+
+          <footer>
+            <p>
+              &copy;
+              Copyright UMD | UMD HTML/CSS Summer Camp |
+              <i>All Rights Reserved</i>.
+            </p>
+            <p>Developed by: Sarah J. Smith</p>
+            <hr>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

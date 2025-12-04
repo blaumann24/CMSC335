@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <title>JS Example</title>
+   </head>
+
+   <body>
+      <script>
+         "use strict";
+
+         const student = new Object();
+         student.name = "Rose";
+         Object.preventExtensions(student);
+
+         document.writeln("***** preventExtensions *****");
+         // student.gpa = 3.2; // NOT Allowed
+         student.name = "Mark"; // You can change existing properties
+         document.writeln(`<br>gpa: ${student.gpa}`);
+         document.writeln(`<br>name: ${student.name}<br>`);
+
+         /* We can delete properties of object we prevented extensions */
+         delete student.name;
+         document.writeln(`<br>name (after deleting): ${student.name}`);
+
+         document.writeln("<br><br>***** sealing object *****");
+         /* Sealing the object */
+         const game = new Object();
+         game.name = "SuperTetris";
+         Object.seal(game);
+
+         // game.year = 2000; // Adding property NOT Allowed
+         // delete game.name; // Removing property NOT Allowed
+         document.writeln(`<br>Game name: ${game.name}`);
+         document.writeln(`<br>Extensible: ${Object.isExtensible(game)}`);
+         document.writeln(`<br>Sealed: ${Object.isSealed(game)}`);
+         game.name = "AnotherTetris"; // We can change the property value
+         document.writeln(`<br>After changing name: ${game.name}`);
+      </script>
+   </body>
+</html>

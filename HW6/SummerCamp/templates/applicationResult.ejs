@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Confirmation</title>
+</head>
+
+<body>
+    <h1>Applicants Data</h1>
+
+    <p><strong>Name:</strong> <%= application.name %></p>
+    <p><strong>Email Address:</strong> <%= application.email %></p>
+    <p><strong>GPA:</strong> <%= application.gpa %></p>
+    <p><strong>Background Information:</strong> <%= application.background %></p>
+    <hr/>
+    <p>
+      Task completed at <%= timestamp %>
+    </p>
+    <hr/>
+
+    <p><a href="/">HOME</a></p>
+
+</body>
+</html>
